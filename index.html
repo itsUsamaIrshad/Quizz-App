@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="A modern quiz application built with HTML, CSS and JavaScript."
+    />
+
+    <title>Quiz Hub</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="quiz-app">
+      <!-- ================= START SCREEN ================= -->
+
+      <section class="screen active" id="start-screen">
+        <div class="start-content">
+          <p class="subtitle">Test Your Knowledge</p>
+
+          <h1>QuizHub</h1>
+
+          <p class="description">
+            Challenge yourself with fun questions and see how much you really
+            know.
+          </p>
+
+          <div class="quiz-stats">
+            <div class="stat">
+              <strong id="question-count"> 5 </strong>
+
+              <small> Questions </small>
+            </div>
+
+            <div class="stat">
+              <strong> Easy </strong>
+
+              <small> Difficulty </small>
+            </div>
+
+            <div class="stat">
+              <strong> Score </strong>
+
+              <small> Track </small>
+            </div>
+          </div>
+
+          <button class="primary-btn" id="start-btn" type="button">
+            Start Quiz
+          </button>
+        </div>
+      </section>
+
+      <!-- ================= QUIZ SCREEN ================= -->
+
+      <section class="screen" id="quiz-screen">
+        <header class="quiz-header">
+          <div class="quiz-top">
+            <div>
+              <span class="label"> QUESTION </span>
+
+              <span class="question-counter">
+                <strong id="current-question"> 1 </strong>
+
+                /
+
+                <span id="total-questions"> 5 </span>
+              </span>
+            </div>
+
+            <div class="score-box">
+              Score:
+
+              <strong id="score"> 0 </strong>
+            </div>
+          </div>
+
+          <div class="progress-container">
+            <div class="progress-bar" id="progress"></div>
+          </div>
+        </header>
+
+        <!-- QUESTION -->
+
+        <div class="question-area">
+          <span class="question-label"> QUESTION </span>
+
+          <h2 id="question-text">Question goes here</h2>
+        </div>
+
+        <!-- ANSWERS -->
+
+        <div class="answers-container" id="answers-container">
+          <!-- Answers will be created using JavaScript -->
+        </div>
+
+        <!-- FOOTER -->
+
+        <div class="quiz-footer">
+          <p id="answer-status">Choose an answer</p>
+
+          <button class="next-btn" id="next-btn" type="button" disabled>
+            Next
+          </button>
+        </div>
+      </section>
+
+      <!-- ================= RESULT SCREEN ================= -->
+
+      <section class="screen" id="result-screen">
+        <div class="result-content">
+          <p class="subtitle">Quiz Completed</p>
+
+          <h1>Your Result</h1>
+
+          <div class="score-circle">
+            <span id="final-score"> 0 </span>
+
+            <small>
+              /
+
+              <span id="max-score"> 5 </span>
+            </small>
+          </div>
+
+          <h2 id="result-message">Good Job!</h2>
+
+          <p class="percentage">
+            You scored
+
+            <strong id="score-percentage"> 0% </strong>
+          </p>
+
+          <button class="primary-btn" id="restart-btn" type="button">
+            Try Again
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
